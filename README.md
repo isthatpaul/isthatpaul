@@ -6,6 +6,6 @@ CS undergrad at De La Salle University (`'28`). Into data science, machine learn
 
 Open to SWE, data, and ML internships.
 
-When I'm not training models or debugging segfaults, I'm probably overanalyzing league of legends games or losing a pickleball rally.
+When I'm not training models or debugging segfaults, I'm probably overanalyzing league of legends games or losing a pickleball or badminton rally.
 
 [Portfolio](https://isthatpaul.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/paul-martin-ryan-crisologo) · [Email](mailto:paulryan0613@gmail.com)
